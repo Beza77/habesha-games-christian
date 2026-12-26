@@ -1,13 +1,493 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=https://habeshagames.com/">
-<link rel="canonical" href="https://habeshagames.com/">
-<title>Redirecting to Habesha Games</title>
-<script>location.replace("https://habeshagames.com/");</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J90QD2SYRK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-J90QD2SYRK');
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6168738740643221"
+     crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+Ethiopic:wght@500;600;700&display=swap" rel="stylesheet">
+  <title>ሀበሻ ጌምስ | Quiz • Riddles • Brain Games — Habesha Games</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #eaf4f6;
+      --navy: #17324d;
+      --ink: #19334b;
+      --muted: #637b8d;
+      --panel: #ffffff;
+      --panel-2: #dfeef1;
+      --line: #c7dde2;
+      --cyan: #17a9be;
+      --cyan-dark: #0a788b;
+      --yellow: #f6c548;
+      --orange: #f17935;
+      --green: #2ca272;
+      --red: #dc584b;
+      --shadow: 0 18px 42px rgba(23,50,77,.16);
+      --focus: #004fd7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101d28;
+        --navy: #e9f7fb;
+        --ink: #edf7f9;
+        --muted: #aac0ca;
+        --panel: #192b38;
+        --panel-2: #203846;
+        --line: #36505e;
+        --cyan: #3cc2d4;
+        --cyan-dark: #75d9e6;
+        --yellow: #f4c95e;
+        --orange: #ff9557;
+        --green: #57c491;
+        --red: #ff8175;
+        --shadow: 0 20px 46px rgba(0,0,0,.32);
+        --focus: #8dc5ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { min-height: 100%; background: var(--bg); scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      overflow-x: hidden;
+      background:
+        radial-gradient(circle at 88% 3%, color-mix(in srgb, var(--yellow) 24%, transparent) 0 190px, transparent 191px),
+        radial-gradient(circle at 8% 30%, color-mix(in srgb, var(--cyan) 13%, transparent) 0 260px, transparent 261px),
+        var(--bg);
+      color: var(--ink);
+      font-family: "Fredoka", "Noto Sans Ethiopic", system-ui, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    button, input { font: inherit; }
+    button:focus-visible, input:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+    .topbar { width: min(1180px, 100%); margin: 0 auto; padding: max(10px, env(safe-area-inset-top)) clamp(16px, 4vw, 42px) 2px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--navy); text-decoration: none; }
+    .brand-logo { width: 42px; height: 42px; border-radius: 12px; border: 1px solid var(--line); display: block; background: #17324d; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.12; }
+    .brand-am { font-family: "Noto Sans Ethiopic", sans-serif; font-weight: 700; font-size: 1.18rem; }
+    .brand-en { font-size: .68rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+    .icon-btn { width: 44px; height: 44px; border-radius: 14px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); display: grid; place-items: center; cursor: pointer; box-shadow: 0 6px 16px rgba(23,50,77,.08); }
+    .icon-btn svg { width: 20px; height: 20px; }
+
+    .page { width: min(1180px, 100%); margin: 0 auto; padding: 6px clamp(16px, 4vw, 42px) max(44px, env(safe-area-inset-bottom)); }
+
+    .hero h1 { margin: 8px 0 0; color: var(--navy); font-size: clamp(1.7rem, 6.4vw, 2.6rem); line-height: 1.05; letter-spacing: -.03em; text-wrap: balance; }
+    .hero-tagline { display: inline-block; margin: 12px 0 0; padding: 7px 16px; border-radius: 999px; background: #17324d; color: #f6c548; font-weight: 700; font-size: .92rem; letter-spacing: .04em; }
+    .hero-sub { margin: 10px 0 14px; color: var(--muted); font-size: clamp(.9rem, 2.6vw, 1.02rem); font-family: "Noto Sans Ethiopic", sans-serif; line-height: 1.5; }
+
+    .search { position: relative; display: block; }
+    .search svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 21px; color: var(--muted); pointer-events: none; }
+    .search input { width: 100%; min-height: 48px; border: 2px solid var(--line); border-radius: 16px; padding: 9px 16px 9px 47px; color: var(--ink); background: var(--panel); box-shadow: 0 8px 20px rgba(23,50,77,.08); }
+    .search input::placeholder { color: var(--muted); opacity: 1; }
+
+    .pills { display: flex; gap: 8px; overflow-x: auto; padding: 10px 2px 4px; scrollbar-width: none; }
+    .pills::-webkit-scrollbar { display: none; }
+    .pill { flex: 0 0 auto; border: 1px solid var(--line); border-radius: 999px; min-height: 40px; padding: 8px 18px; background: var(--panel); color: var(--ink); font-weight: 600; cursor: pointer; font-size: .92rem; }
+    .pill[aria-pressed="true"] { background: var(--navy); color: var(--bg); border-color: var(--navy); }
+
+    .count-row { margin: 10px 0 0; }
+    .count-pill { border: 0; border-radius: 999px; padding: 9px 18px; background: var(--yellow); color: #352700; font-weight: 700; font-size: .9rem; cursor: pointer; box-shadow: 0 3px 0 rgba(139,60,0,.35); }
+
+    .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 28px 0 12px; }
+    .section-head h2 { margin: 0; font-size: clamp(1.15rem, 3vw, 1.4rem); color: var(--navy); letter-spacing: -.015em; }
+    .section-head h2 .am { font-weight: 500; color: var(--muted); font-size: .85em; }
+    .section-head > span.sub { color: var(--muted); font-size: .88rem; text-align: right; }
+
+    .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+    .game-card {
+      border: 0; border-radius: 20px; overflow: hidden; padding: 0; background: var(--panel); color: var(--ink);
+      box-shadow: var(--shadow); cursor: pointer; text-align: left; display: flex; flex-direction: column;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .game-card:hover { transform: translateY(-4px); box-shadow: 0 24px 52px rgba(23,50,77,.22); }
+    .game-card:active { transform: translateY(1px); }
+    .cover { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--panel-2); }
+    .cover img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .35s ease; }
+    .game-card:hover .cover img { transform: scale(1.04); }
+    .card-body { padding: 12px 14px 15px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+    .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+    .tag { background: var(--panel-2); color: var(--muted); border-radius: 999px; padding: 3px 10px; font-size: .7rem; font-weight: 600; }
+    .card-body h3 { margin: 0; font-size: 1.06rem; letter-spacing: -.01em; color: var(--navy); line-height: 1.15; }
+    .card-body .desc { margin: 0; color: var(--muted); font-size: .86rem; line-height: 1.45; flex: 1; }
+    .play-btn { margin-top: 5px; align-self: flex-start; background: var(--yellow); color: #352700; font-weight: 700; border-radius: 999px; padding: 9px 24px; font-size: .92rem; box-shadow: 0 3px 0 rgba(139,60,0,.35); }
+
+    .featured { flex-direction: row; align-items: stretch; grid-column: 1 / -1; }
+    .featured .cover { flex: 1 1 56%; aspect-ratio: auto; min-height: 230px; }
+    .featured .card-body { flex: 1 1 44%; justify-content: center; padding: 24px; gap: 10px; }
+    .featured .card-body h3 { font-size: clamp(1.35rem, 3.4vw, 1.9rem); }
+    .featured .card-body .desc { font-size: 1rem; }
+    .featured .play-btn { font-size: 1.05rem; padding: 12px 34px; }
+
+    .recent-row { display: flex; gap: 10px; overflow-x: auto; padding: 2px 2px 8px; scrollbar-width: none; }
+    .recent-row::-webkit-scrollbar { display: none; }
+    .recent-card { flex: 0 0 auto; display: flex; align-items: center; gap: 12px; border: 1px solid var(--line); background: var(--panel); border-radius: 16px; padding: 8px 16px 8px 8px; cursor: pointer; color: var(--ink); box-shadow: 0 8px 20px rgba(23,50,77,.08); text-align: left; }
+    .recent-card img { width: 62px; height: 62px; border-radius: 12px; object-fit: cover; }
+    .recent-card .t { font-weight: 700; font-size: .9rem; line-height: 1.2; }
+    .recent-card .s { font-size: .76rem; color: var(--cyan-dark); font-weight: 600; margin-top: 3px; }
+
+    .together-banner { margin-top: 16px; border-radius: 22px; padding: 24px clamp(18px, 4vw, 30px); background: linear-gradient(135deg, #17324d 0%, #0a788b 100%); color: #fff; box-shadow: var(--shadow); }
+    .together-banner h3 { margin: 0 0 8px; font-size: clamp(1.15rem, 3vw, 1.4rem); letter-spacing: -.01em; }
+    .together-banner p { margin: 0 0 16px; color: #dceef3; font-size: .93rem; line-height: 1.55; max-width: 60ch; }
+    .together-banner p .step { font-weight: 700; color: #fff; }
+    .cta { border: 0; background: var(--yellow); color: #352700; font-weight: 700; border-radius: 999px; padding: 13px 30px; cursor: pointer; font-size: 1rem; box-shadow: 0 4px 0 rgba(0,0,0,.22); }
+    .cta:active { transform: translateY(2px); box-shadow: none; }
+
+    .empty { display: none; padding: 48px 18px; text-align: center; color: var(--muted); border: 2px dashed var(--line); border-radius: 20px; background: color-mix(in srgb, var(--panel) 70%, transparent); }
+    .empty strong { display: block; color: var(--ink); font-size: 1.2rem; margin-bottom: 5px; }
+
+    .site-intro { color: var(--muted); max-width: 780px; margin: 34px auto 0; line-height: 1.6; font-size: .88rem; text-align: center; }
+    .site-footer { display: flex; justify-content: space-between; align-items: center; gap: 10px 18px; flex-wrap: wrap; width: min(1180px, 100%); margin: 26px auto 0; padding: 20px clamp(16px, 4vw, 42px) 10px; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); }
+    .site-footer nav a { color: var(--muted); margin-left: 18px; text-decoration: none; font-weight: 600; }
+    .site-footer nav a:hover { color: var(--ink); text-decoration: underline; }
+
+    .player { position: fixed; inset: 0; z-index: 20; display: none; background: #0d1923; }
+    .player.open { display: block; }
+    .player-bar { position: absolute; z-index: 2; top: max(10px, env(safe-area-inset-top)); left: 10px; right: 10px; height: 50px; display: flex; align-items: center; justify-content: space-between; gap: 12px; pointer-events: none; }
+    .back-btn, .fullscreen-btn { pointer-events: auto; min-height: 44px; border: 1px solid rgba(255,255,255,.25); border-radius: 14px; padding: 8px 14px; color: #fff; background: rgba(10,24,35,.86); font-weight: 700; box-shadow: 0 8px 24px rgba(0,0,0,.22); cursor: pointer; }
+    .back-btn { display: flex; align-items: center; gap: 8px; }
+    .back-btn svg, .fullscreen-btn svg { width: 20px; height: 20px; }
+    .player-title { color: white; text-shadow: 0 2px 8px rgba(0,0,0,.6); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .game-frame { position: absolute; left: 0; right: 0; top: calc(max(10px, env(safe-area-inset-top)) + 58px); width: 100%; height: calc(100% - (max(10px, env(safe-area-inset-top)) + 58px)); border: 0; background: #fff; display: block; }
+
+    @media (max-width: 760px) {
+      .page { padding-inline: 14px; }
+      .games { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .card-body h3 { font-size: .98rem; }
+      .card-body .desc { font-size: .8rem; }
+      .play-btn { padding: 8px 20px; font-size: .85rem; }
+      .player-bar { height: 46px; }
+      .fullscreen-btn { display: none; }
+    }
+    @media (max-width: 640px) {
+      .featured { flex-direction: column; }
+      .featured .cover { aspect-ratio: 16 / 9; min-height: 0; }
+      .featured .card-body { padding: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+  
+    .editorial { max-width: 860px; margin: 40px auto 0; padding: clamp(20px,3.5vw,36px); background: var(--panel); border: 1px solid var(--line); border-radius: 22px; }
+    .editorial h2 { margin: 0 0 12px; font-size: clamp(20px,2.6vw,28px); color: var(--ink); text-align: center; }
+    .editorial h3 { margin: 22px 0 8px; font-size: 1.05rem; color: var(--ink); }
+    .editorial p, .editorial li { color: var(--muted); line-height: 1.75; font-size: .95rem; }
+    .editorial ul { padding-left: 20px; margin: 8px 0; }
+    .editorial li { margin: 6px 0; }
+    .editorial .am-line { text-align: center; font-size: 1.05rem; color: var(--ink); margin-top: 20px; }
+  </style>
 </head>
 <body>
-<p>Redirecting to <a href="https://habeshagames.com/">habeshagames.com</a>…</p>
+  <header class="topbar">
+    <a class="brand" href="./"><img class="brand-logo" src="assets/logo.png" alt="Habesha Games logo" /><span class="brand-text"><span class="brand-am" lang="am">ሀበሻ ጌምስ</span><span class="brand-en">Habesha Games</span></span></a>
+    <button class="icon-btn" id="searchToggle" type="button" aria-label="Search games">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+    </button>
+  </header>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title" lang="am">ሀበሻ ጌምስ</h1>
+      <p class="hero-tagline">Quiz • Riddles • Brain Games</p>
+      <p class="hero-sub">Pick a game. Play right away. <span lang="am">የኢትዮጵያ ጨዋታዎች — አብረን እንጫወት።</span></p>
+      <label class="search">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+        <input id="search" type="search" placeholder="Search games…" autocomplete="off" />
+      </label>
+      <div class="pills" role="group" aria-label="Filter games">
+        <button class="pill" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="pill" type="button" data-filter="solo" aria-pressed="false">👤 Solo</button>
+        <button class="pill" type="button" data-filter="group" aria-pressed="false">👥 Group</button>
+        <button class="pill" type="button" data-filter="music" aria-pressed="false">🎵 Music</button>
+        <button class="pill" type="button" data-filter="baby-shower" aria-pressed="false">🎀 Baby Shower</button>
+        <button class="pill" type="button" data-filter="bridal-shower" aria-pressed="false">💍 Bridal Shower</button>
+      </div>
+      <div class="count-row"><button class="count-pill" id="countPill" type="button"></button></div>
+    </section>
+
+    <section id="recentSec" aria-labelledby="recentTitle" hidden>
+      <div class="section-head"><h2 id="recentTitle">👋 Welcome back <span class="am" lang="am">· እንኳን ደህና መጡ</span></h2></div>
+      <div class="recent-row" id="recentRow"></div>
+    </section>
+
+    <section id="togetherSec" aria-labelledby="togetherTitle">
+      <div class="section-head">
+        <h2 id="togetherTitle">👥 Play Together <span class="am" lang="am">· የቡድን ጨዋታዎች</span></h2>
+        <span class="sub">One host. Everyone plays on their phone!</span>
+      </div>
+      <div class="games" id="togetherGrid"></div>
+      <div class="together-banner" id="togetherBanner">
+        <h3>One phone. Everyone plays.</h3>
+        <p><span class="step">Create a game →</span> Share the code → <span class="step">Everyone joins on their phone.</span><br />No downloads, no sign-up — the big screen is optional.</p>
+        <button class="cta" id="startGroup" type="button">👥 Start a Group Game</button>
+      </div>
+    </section>
+
+    <section id="soloSec" aria-labelledby="soloTitle">
+      <div class="section-head">
+        <h2 id="soloTitle">👤 Solo Games <span class="am" lang="am">· የነጠላ ጨዋታዎች</span></h2>
+        <span class="sub">Play on your own, anytime.</span>
+      </div>
+      <div class="games" id="soloGrid"></div>
+    </section>
+
+    <section id="allSec" aria-labelledby="allTitle">
+      <div class="section-head"><h2 id="allTitle">🎮 All Games <span class="am" lang="am">· ሁሉም ጨዋታዎች</span></h2><span class="sub" id="resultCount"></span></div>
+      <div class="games" id="allGrid"></div>
+      <div class="empty" id="emptyState"><strong>No games found</strong>Try another search or category.</div>
+    </section>
+
+    <section id="babyShowerSec" aria-labelledby="babyShowerTitle">
+      <div class="section-head">
+        <h2 id="babyShowerTitle">🎀 Baby Shower <span class="am" lang="am">· የሕፃን ሻወር</span></h2>
+        <span class="sub">Games for the baby shower.</span>
+      </div>
+      <div class="games" id="babyShowerGrid"></div>
+    </section>
+
+    <section id="bridalShowerSec" aria-labelledby="bridalShowerTitle">
+      <div class="section-head">
+        <h2 id="bridalShowerTitle">💍 Bridal Shower <span class="am" lang="am">· የሙሽሪት ሻወር</span></h2>
+        <span class="sub">Games for the bridal shower.</span>
+      </div>
+      <div class="games" id="bridalShowerGrid"></div>
+    </section>
+
+
+    <p class="site-intro">Free Ethiopian-themed games — no downloads, no sign-up. Play right in your browser.</p>
+    <section class="editorial" aria-label="About Habesha Games">
+      <h2>What is Habesha Games? <span lang="am">ሐበሻ ጨዋታዎች ምንድን ነው?</span></h2>
+      <p>Habesha Games is a collection of free games with an Ethiopian soul, made to be played right in your browser — no downloads, no sign-ups, no accounts. Everything runs on your phone, tablet, or computer, so the fun starts the moment you tap a game tile.</p>
+      <h3>Who it's for</h3>
+      <p>These games were made for Habesha and Ethiopian-American families first, and everyone is welcome. Kids play solo games to learn Amharic letters, words, and songs while having fun. Parents and grandparents join in on music games built around the worship songs and mezmur everyone already knows. And party hosts — this is where Habesha Games really shines — run full group games at baby showers, bridal showers, birthdays, and church gatherings, with guests playing along on their own phones.</p>
+      <h3>Solo games and group games</h3>
+      <p>The <strong>Solo Games</strong> section is all about playing on your own, anytime: arcade runners through the streets of Addis, memory games, emoji puzzles, and song-guessing challenges. The <strong>Play Together</strong> section is built for crowds: one person hosts, everyone else joins with a short 4-letter code on their phone — no app to install, and the big screen is optional. Bingo callers, lyric finishers, and song wheels turn an ordinary party into a night people talk about.</p>
+      <h3>Made with love, played together</h3>
+      <p>Habesha Games is built by a Habesha mom in Dallas who wanted games her own kids — and her whole community — could see themselves in: the buna ceremony, the taxi rides, the shower games, the church songs. New games are added regularly, and every game is free forever. So pick a tile, gather your people, and play. <span lang="am">እንኳን ደህና መጡ — welcome!</span></p>
+      <p class="am-line" lang="am">አብረን እንጫወት — let's play together.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Habesha Games</span>
+    <nav aria-label="Site"><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="contact.html">Contact</a><a href="https://www.tiktok.com/@habeshagamesapp" target="_blank" rel="noopener">TikTok</a></nav>
+  </footer>
+
+  <section class="player" id="player" aria-hidden="true" aria-label="Game player">
+    <div class="player-bar">
+      <button type="button" class="back-btn" id="closePlayer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>Games</button>
+      <div class="player-title" id="playerTitle"></div>
+      <button type="button" class="fullscreen-btn" id="fullScreen" aria-label="Enter full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg></button>
+    </div>
+
+    <iframe class="game-frame" id="gameFrame" title="Game" allow="autoplay; fullscreen" src="about:blank"></iframe>
+  </section>
+
+  <!--
+    Games hidden by owner request (2026-09-26) or not yet perfected live in games/<dir>/.
+    To bring one back, add an entry to the GAMES array below with its art in assets/cards/.
+    Hidden: guess-the-word-by-emoji, buna-run, injera-stack, taxi-addis, memory-match,
+    simon-says-amharic, yadons-addis-drive, salems-playground-quest, barbie-floor-is-lava,
+    fidel-fall, anebabero.
+  -->
+  <script>
+    (function () {
+      // Bump this every time a game is updated so players always load the fresh copy, never a cached one.
+      // Card art URLs carry it too, so a fresh deploy can never show a stale cached miss.
+      var SITE_VERSION = '20261226a';
+      // Single source of truth for the game library. mode: 'solo' | 'group'.
+      var GAMES = [
+        { src: 'games/riddles/', title: 'Riddles', am: 'እንቆቅልሽ', desc: 'Think it through — can you guess the answer?', mode: 'solo', img: 'assets/cards/riddles.jpg?v=' + SITE_VERSION, featured: true },
+        { src: 'games/word-scramble/', title: 'Word Scramble', am: 'ቃላት አደራድር', desc: 'Unscramble the Amharic word before time runs out!', mode: 'solo', img: 'assets/cards/word-scramble.jpg?v=' + SITE_VERSION },
+        { src: 'games/listen-party/', title: 'Listen & Guess the Song', am: 'አድምጠው ገምት', desc: 'Hear the song clip, pick the answer!', mode: 'group', img: 'assets/cards/listen-party.jpg?v=' + SITE_VERSION, featured: true },
+        { src: 'games/heads-up/', title: 'Heads Up', am: 'የጭንቅላት ጨዋታ', desc: 'Hold the phone to your forehead — friends give clues, you guess the word!', mode: 'group', img: 'assets/cards/heads-up.jpg?v=' + SITE_VERSION },
+        { src: 'games/guess-party/', title: 'Read & Guess the Song', am: 'የቡድን ጨዋታ', desc: 'One host, everyone plays on their phone!', mode: 'group', img: 'assets/cards/guess-party.jpg?v=' + SITE_VERSION },
+                        { src: 'games/guess-the-game/', title: 'Guess the Song', am: 'መዝሙር', desc: 'Hear a clip, name the song.', mode: 'solo', img: 'assets/cards/guess-the-game.jpg?v=' + SITE_VERSION },
+        { src: 'games/guess-from-lyrics/', title: 'Guess from the Lyrics', am: 'ከግጥሙ ገምት', desc: 'Read the lines, guess the song.', mode: 'solo', img: 'assets/cards/guess-from-lyrics.jpg?v=' + SITE_VERSION },
+        { src: 'games/worship-song-bingo/', title: 'Worship Song Bingo', am: 'የመዝሙር ብንጎ', desc: 'Mark each song, shout bingo!', mode: 'group', img: 'assets/cards/worship-song-bingo.jpg?v=' + SITE_VERSION },
+        { src: 'games/song-roulette/', title: 'የመዝሙር እጣ (Song Roulette)', am: 'የመዝሙር እጣ', desc: 'Spin the wheel for your next worship song.', mode: 'group', img: 'assets/cards/song-roulette.jpg?v=' + SITE_VERSION },
+        { src: 'games/finish-the-lyrics/', title: 'Finish the Lyrics', am: 'የመዝሙሩን ቀጣይ መስመር', desc: 'Pick the next line, collect points.', mode: 'solo', img: 'assets/cards/finish-the-lyrics.jpg?v=' + SITE_VERSION },
+        { src: 'games/baby-shower-bingo/', title: 'Baby Shower Bingo', am: 'የሕፃን ሻወር ብንጎ', desc: 'Host calls the items, everyone marks their card — five in a row shouts BINGO!', mode: 'group', cat: 'baby-shower', img: 'assets/cards/baby-shower-bingo.jpg?v=' + SITE_VERSION, featured: true },
+        { src: 'games/bridal-shower-bingo/', title: 'Bridal Shower Bingo', am: 'የሙሽሪት ሻወር ብንጎ', desc: 'Host calls the wedding items, everyone marks their card — five in a row shouts BINGO!', mode: 'group', cat: 'bridal-shower', img: 'assets/cards/bridal-shower-bingo.jpg?v=' + SITE_VERSION }
+];
+      var bySrc = {};
+      GAMES.forEach(function (g) { bySrc[g.src] = g; });
+
+      function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+      function modeTag(mode) { return mode === 'group' ? '👥 Group' : '👤 Solo'; }
+
+      function cardHTML(g, featured) {
+        return '<button class="game-card' + (featured ? ' featured' : '') + '" type="button"' +
+          ' data-src="' + g.src + '" data-title="' + esc(g.title + ' ' + g.am) + '" data-mode="' + g.mode + '" data-cat="' + (g.cat || '') + '"' +
+          ' aria-label="Play ' + esc(g.title) + '">' +
+          '<span class="cover"><img src="' + g.img + '" alt="' + esc(g.title) + ' artwork" loading="lazy" /></span>' +
+          '<span class="card-body"><span class="tags"><span class="tag">🎵 Music</span><span class="tag">' + modeTag(g.mode) + '</span></span>' +
+          '<h3>' + esc(g.title) + '</h3>' +
+          '<p class="desc">' + esc(g.desc) + '</p>' +
+          '<span class="play-btn">▶ ' + (featured ? 'PLAY NOW' : 'PLAY') + '</span></span></button>';
+      }
+
+      // Render sections from the data.
+      document.getElementById('togetherGrid').innerHTML = GAMES.filter(function (g) { return g.mode === 'group'; }).map(function (g) { return cardHTML(g, !!g.featured); }).join('');
+      document.getElementById('soloGrid').innerHTML = GAMES.filter(function (g) { return g.mode === 'solo'; }).map(function (g) { return cardHTML(g, !!g.featured); }).join('');
+      document.getElementById('babyShowerGrid').innerHTML = GAMES.filter(function (g) { return g.cat === 'baby-shower'; }).map(function (g) { return cardHTML(g, !!g.featured); }).join('');
+      document.getElementById('bridalShowerGrid').innerHTML = GAMES.filter(function (g) { return g.cat === 'bridal-shower'; }).map(function (g) { return cardHTML(g, !!g.featured); }).join('');
+      document.getElementById('allGrid').innerHTML = GAMES.map(function (g) { return cardHTML(g, !!g.featured); }).join('');
+
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.game-card'));
+      var pills = Array.prototype.slice.call(document.querySelectorAll('.pill'));
+      var search = document.getElementById('search');
+      var count = document.getElementById('resultCount');
+      var empty = document.getElementById('emptyState');
+      var player = document.getElementById('player');
+      var frame = document.getElementById('gameFrame');
+      var title = document.getElementById('playerTitle');
+      var recentSec = document.getElementById('recentSec');
+      var recentRow = document.getElementById('recentRow');
+      var activeFilter = 'all';
+      // (SITE_VERSION is declared above, next to the GAMES array.)
+
+      var groupCount = GAMES.filter(function (g) { return g.mode === 'group'; }).length;
+      var countPill = document.getElementById('countPill');
+      countPill.textContent = GAMES.length + ' games · ' + groupCount + ' multiplayer →';
+      countPill.addEventListener('click', function () {
+        document.getElementById('allSec').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      function setFilter(name) {
+        activeFilter = name;
+        pills.forEach(function (item) { item.setAttribute('aria-pressed', item.dataset.filter === name ? 'true' : 'false'); });
+        updateGames();
+      }
+      pills.forEach(function (button) {
+        button.addEventListener('click', function () { setFilter(button.dataset.filter); });
+      });
+      document.getElementById('startGroup').addEventListener('click', function () {
+        setFilter('group');
+        document.getElementById('togetherSec').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      document.getElementById('searchToggle').addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        search.focus({ preventScroll: true });
+      });
+
+      function matches(card, query) {
+        var modeOk = activeFilter === 'all' ||
+          (activeFilter === 'music') ||
+          card.dataset.mode === activeFilter ||
+          card.dataset.cat === activeFilter;
+        var textOk = !query || card.dataset.title.toLocaleLowerCase().indexOf(query) !== -1;
+        return modeOk && textOk;
+      }
+
+      function filterGrid(gridId, query) {
+        var grid = document.getElementById(gridId);
+        var visible = 0;
+        Array.prototype.forEach.call(grid.querySelectorAll('.game-card'), function (card) {
+          var show = matches(card, query);
+          card.hidden = !show;
+          if (show) visible += 1;
+        });
+        return visible;
+      }
+
+      function updateGames() {
+        var query = search.value.trim().toLocaleLowerCase();
+        var searching = query.length > 0 || activeFilter !== 'all';
+
+        var togetherVisible = filterGrid('togetherGrid', query);
+        document.getElementById('togetherSec').style.display = togetherVisible ? '' : 'none';
+
+        var soloVisible = filterGrid('soloGrid', query);
+        document.getElementById('soloSec').style.display = soloVisible ? '' : 'none';
+
+        var babyShowerVisible = filterGrid('babyShowerGrid', query);
+        document.getElementById('babyShowerSec').style.display = babyShowerVisible ? '' : 'none';
+
+        var bridalShowerVisible = filterGrid('bridalShowerGrid', query);
+        document.getElementById('bridalShowerSec').style.display = bridalShowerVisible ? '' : 'none';
+
+        var allVisible = filterGrid('allGrid', query);
+        count.textContent = allVisible + (allVisible === 1 ? ' game' : ' games');
+        empty.style.display = allVisible ? 'none' : 'block';
+
+        renderRecent(searching);
+      }
+      search.addEventListener('input', updateGames);
+
+      // ---- Recently played (localStorage, no account needed) ----
+      var RECENT_KEY = 'hg_recent_v1';
+      var RECENT_MAX = 6;
+      function readRecent() {
+        try {
+          var list = JSON.parse(localStorage.getItem(RECENT_KEY) || '[]');
+          return Array.isArray(list) ? list.filter(function (src) { return bySrc[src]; }) : [];
+        } catch (e) { return []; }
+      }
+      function recordRecent(src) {
+        var list = readRecent().filter(function (s) { return s !== src; });
+        list.unshift(src);
+        try { localStorage.setItem(RECENT_KEY, JSON.stringify(list.slice(0, RECENT_MAX))); } catch (e) {}
+        renderRecent(false);
+      }
+      function renderRecent(searching) {
+        var list = readRecent();
+        if (!list.length || searching) { recentSec.hidden = true; return; }
+        recentSec.hidden = false;
+        recentRow.innerHTML = list.map(function (src) {
+          var g = bySrc[src];
+          return '<button class="recent-card" type="button" data-src="' + g.src + '" aria-label="Play ' + esc(g.title) + ' again">' +
+            '<img src="' + g.img + '" alt="" loading="lazy" />' +
+            '<span><span class="t">' + esc(g.title) + '</span><br /><span class="s">▶ Play again</span></span></button>';
+        }).join('');
+        Array.prototype.forEach.call(recentRow.querySelectorAll('.recent-card'), function (btn) {
+          btn.addEventListener('click', function () { openGame(bySrc[btn.dataset.src]); });
+        });
+      }
+
+      function openGame(game) {
+        var g = typeof game === 'string' ? bySrc[game] : game;
+        if (!g) return;
+        title.textContent = g.title;
+        frame.src = g.src + '?v=' + SITE_VERSION;
+        player.classList.add('open');
+        player.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        document.getElementById('closePlayer').focus();
+        recordRecent(g.src);
+      }
+      function closeGame() {
+        player.classList.remove('open');
+        player.setAttribute('aria-hidden', 'true');
+        frame.src = 'about:blank';
+        document.body.style.overflow = '';
+      }
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () { openGame(bySrc[card.dataset.src]); });
+      });
+      document.getElementById('closePlayer').addEventListener('click', closeGame);
+      document.addEventListener('keydown', function (event) { if (event.key === 'Escape' && player.classList.contains('open')) closeGame(); });
+      document.getElementById('fullScreen').addEventListener('click', function () {
+        if (player.requestFullscreen) player.requestFullscreen();
+      });
+
+      updateGames();
+    }());
+  </script>
 </body>
 </html>
