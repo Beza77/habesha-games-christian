@@ -214,8 +214,6 @@
         <button class="pill" type="button" data-filter="solo" aria-pressed="false">👤 Solo</button>
         <button class="pill" type="button" data-filter="group" aria-pressed="false">👥 Group</button>
         <button class="pill" type="button" data-filter="music" aria-pressed="false">🎵 Music</button>
-        <button class="pill" type="button" data-filter="baby-shower" aria-pressed="false">🎀 Baby Shower</button>
-        <button class="pill" type="button" data-filter="bridal-shower" aria-pressed="false">💍 Bridal Shower</button>
       </div>
       <div class="count-row"><button class="count-pill" id="countPill" type="button"></button></div>
     </section>
@@ -252,7 +250,7 @@
       <div class="empty" id="emptyState"><strong>No games found</strong>Try another search or category.</div>
     </section>
 
-    <section id="babyShowerSec" aria-labelledby="babyShowerTitle">
+    <section id="babyShowerSec" hidden aria-labelledby="babyShowerTitle">
       <div class="section-head">
         <h2 id="babyShowerTitle">🎀 Baby Shower <span class="am" lang="am">· የሕፃን ሻወር</span></h2>
         <span class="sub">Games for the baby shower.</span>
@@ -260,7 +258,7 @@
       <div class="games" id="babyShowerGrid"></div>
     </section>
 
-    <section id="bridalShowerSec" aria-labelledby="bridalShowerTitle">
+    <section id="bridalShowerSec" hidden aria-labelledby="bridalShowerTitle">
       <div class="section-head">
         <h2 id="bridalShowerTitle">💍 Bridal Shower <span class="am" lang="am">· የሙሽሪት ሻወር</span></h2>
         <span class="sub">Games for the bridal shower.</span>
@@ -309,21 +307,13 @@
     (function () {
       // Bump this every time a game is updated so players always load the fresh copy, never a cached one.
       // Card art URLs carry it too, so a fresh deploy can never show a stale cached miss.
-      var SITE_VERSION = '20261226b';
+      var SITE_VERSION = '20261226c';
       // Single source of truth for the game library. mode: 'solo' | 'group'.
       var GAMES = [
-        { src: 'games/riddles/', title: 'Riddles', am: 'እንቆቅልሽ', desc: 'Think it through — can you guess the answer?', mode: 'solo', img: 'assets/cards/riddles.jpg?v=' + SITE_VERSION, featured: true },
-        { src: 'games/word-scramble/', title: 'Word Scramble', am: 'ቃላት አደራድር', desc: 'Unscramble the Amharic word before time runs out!', mode: 'solo', img: 'assets/cards/word-scramble.jpg?v=' + SITE_VERSION },
-        { src: 'games/listen-party/', title: 'Listen & Guess the Song', am: 'አድምጠው ገምት', desc: 'Hear the song clip, pick the answer!', mode: 'group', img: 'assets/cards/listen-party.jpg?v=' + SITE_VERSION, featured: true },
-        { src: 'games/heads-up/', title: 'Heads Up', am: 'የጭንቅላት ጨዋታ', desc: 'Hold the phone to your forehead — friends give clues, you guess the word!', mode: 'group', img: 'assets/cards/heads-up.jpg?v=' + SITE_VERSION },
-        { src: 'games/guess-party/', title: 'Read & Guess the Song', am: 'የቡድን ጨዋታ', desc: 'One host, everyone plays on their phone!', mode: 'group', img: 'assets/cards/guess-party.jpg?v=' + SITE_VERSION },
-                        { src: 'games/guess-the-game/', title: 'Guess the Song', am: 'መዝሙር', desc: 'Hear a clip, name the song.', mode: 'solo', img: 'assets/cards/guess-the-game.jpg?v=' + SITE_VERSION },
-        { src: 'games/guess-from-lyrics/', title: 'Guess from the Lyrics', am: 'ከግጥሙ ገምት', desc: 'Read the lines, guess the song.', mode: 'solo', img: 'assets/cards/guess-from-lyrics.jpg?v=' + SITE_VERSION },
-        { src: 'games/worship-song-bingo/', title: 'Worship Song Bingo', am: 'የመዝሙር ብንጎ', desc: 'Mark each song, shout bingo!', mode: 'group', img: 'assets/cards/worship-song-bingo.jpg?v=' + SITE_VERSION },
-        { src: 'games/song-roulette/', title: 'የመዝሙር እጣ (Song Roulette)', am: 'የመዝሙር እጣ', desc: 'Spin the wheel for your next worship song.', mode: 'group', img: 'assets/cards/song-roulette.jpg?v=' + SITE_VERSION },
-        { src: 'games/finish-the-lyrics/', title: 'Finish the Lyrics', am: 'የመዝሙሩን ቀጣይ መስመር', desc: 'Pick the next line, collect points.', mode: 'solo', img: 'assets/cards/finish-the-lyrics.jpg?v=' + SITE_VERSION },
-        { src: 'games/baby-shower-bingo/', title: 'Baby Shower Bingo', am: 'የሕፃን ሻወር ብንጎ', desc: 'Host calls the items, everyone marks their card — five in a row shouts BINGO!', mode: 'group', cat: 'baby-shower', img: 'assets/cards/baby-shower-bingo.jpg?v=' + SITE_VERSION, featured: true },
-        { src: 'games/bridal-shower-bingo/', title: 'Bridal Shower Bingo', am: 'የሙሽሪት ሻወር ብንጎ', desc: 'Host calls the wedding items, everyone marks their card — five in a row shouts BINGO!', mode: 'group', cat: 'bridal-shower', img: 'assets/cards/bridal-shower-bingo.jpg?v=' + SITE_VERSION }
+        { src: 'games/finish-the-lyrics/', title: 'Finish the Song', am: 'የመዝሙሩን ቀጣይ መስመር', desc: 'Pick the next line, collect points.', mode: 'solo', img: 'assets/cards/finish-the-lyrics.jpg?v=' + SITE_VERSION, featured: true },
+        { src: 'games/song-roulette/', title: 'የመዝሙር እጣ (Song Roulette)', am: 'የመዝሙር እጣ', desc: 'Spin the wheel for your next worship song.', mode: 'group', img: 'assets/cards/song-roulette.jpg?v=' + SITE_VERSION, featured: true },
+        { src: 'games/guess-the-game/', title: 'Guess the Song', am: 'መዝሙር', desc: 'Hear a clip, name the song.', mode: 'solo', img: 'assets/cards/guess-the-game.jpg?v=' + SITE_VERSION, featured: true },
+        { src: 'games/guess-party/', title: 'Guess the Song — Group', am: 'የቡድን ጨዋታ', desc: 'One host, everyone plays on their phone!', mode: 'group', img: 'assets/cards/guess-party.jpg?v=' + SITE_VERSION, featured: true }
 ];
       var bySrc = {};
       GAMES.forEach(function (g) { bySrc[g.src] = g; });
